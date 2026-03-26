@@ -8,7 +8,7 @@ nexus_build_result.yaml:
 		exit 0; \
 	fi
 	yarn install --ignore-scripts && yarn compile
-	@echo 'language: typescript' > nexus_build_result.yaml
+	@echo 'language: javascript' > nexus_build_result.yaml
 	@echo 'build_targets:' >> nexus_build_result.yaml
 	@echo '  - .' >> nexus_build_result.yaml
 	@echo 'installation_script: "yarn install --ignore-scripts && yarn compile"' >> nexus_build_result.yaml
