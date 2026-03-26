@@ -1,0 +1,7 @@
+language: typescript
+build_targets:
+  - .
+installation_script: "yarn install --ignore-scripts && yarn compile"
+run_test_command: "cd packages/indexer-common && POSTGRES_TEST_HOST=localhost POSTGRES_TEST_DATABASE=indexer_poc POSTGRES_TEST_USERNAME=testuser POSTGRES_TEST_PASSWORD=testpass LOG_LEVEL=error yarn jest --runInBand --verbose src/__tests__/PoC.test.ts"
+developer_note: ""
+blocking_error: ""
