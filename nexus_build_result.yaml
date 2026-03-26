@@ -1,4 +1,4 @@
-language: typescript
+language: javascript
 build_targets:
   - .
 installation_script: "yarn install --ignore-scripts && yarn compile"
